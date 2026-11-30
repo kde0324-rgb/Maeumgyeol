@@ -1,0 +1,6 @@
+{
+  "name": "온기 (Ongi)",
+  "description": "하루의 감동적인 순간 한 가지를 기록하면 AI가 따뜻한 위로의 편지를 답장해 주는 단일 HTML 기반 감성 일기 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
